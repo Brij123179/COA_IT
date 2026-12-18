@@ -31,7 +31,7 @@ export default function Navbar({ activePage, setActivePage, meta }) {
           style={{ textDecoration: 'none' }}
         >
           <div className="brand-text">
-            <span className="brand-title">{meta?.shortCode || 'ITUC202 - COA'}</span>
+            <span className="brand-title">{meta?.shortCode || 'CEUC202 - COA'}</span>
             <span className="brand-subtitle">{meta?.name || 'Computer Organization and Architecture'}</span>
           </div>
         </a>

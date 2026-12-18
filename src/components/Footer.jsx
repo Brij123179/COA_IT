@@ -10,7 +10,7 @@ export default function Footer({ meta, setActivePage }) {
           {/* Col 1: Brand & Course Info */}
           <div className="footer-col footer-brand">
             <div style={{ marginBottom: '0.85rem' }}>
-              <h3 style={{ fontSize: '1.2rem', margin: 0 }}>{meta?.shortCode || 'ITUC202 - COA'}</h3>
+              <h3 style={{ fontSize: '1.2rem', margin: 0 }}>{meta?.shortCode || 'CEUC202 - COA'}</h3>
             </div>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6', maxWidth: '340px' }}>
               {meta?.name || 'Computer Organization and Architecture'}<br />
@@ -98,7 +98,7 @@ export default function Footer({ meta, setActivePage }) {
             © {currentYear} Department of Information Technology, CSPIT, CHARUSAT. All Rights Reserved.
           </div>
           <div style={{ display: 'flex', gap: '1.25rem', fontSize: '0.82rem', color: 'var(--text-muted)', flexWrap: 'wrap' }}>
-            <span>ITUC202 - COA Course Portal</span>
+            <span>CEUC202 - COA Course Portal</span>
             <span>Charotar University of Science and Technology</span>
           </div>
         </div>

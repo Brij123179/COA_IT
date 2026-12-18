@@ -26,7 +26,7 @@ export default function LessonPlanningPage({ data }) {
       <SectionHeader
         tag="Academic Delivery"
         title="Lesson Planning"
-        subtitle={`Faculty: ${data?.facultyData?.coordinator || 'Dr. Aneri Pandya'} (Assistant Professor) • Course: ${data?.meta?.code || 'ITUC202'} • 45 Teaching Hours`}
+        subtitle={`Faculty: ${data?.facultyData?.coordinator || 'Dr. Aneri Pandya'} (Assistant Professor) • Course: ${data?.meta?.code || 'CEUC202'} • 45 Teaching Hours`}
         rightContent={
           <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
             {localXlsxUrl && (
@@ -63,7 +63,7 @@ export default function LessonPlanningPage({ data }) {
           <div>
             <span className="badge badge-emerald" style={{ marginBottom: '0.25rem' }}>Official Lesson Plan Document</span>
             <h3 style={{ fontSize: '1.25rem', margin: 0 }}>
-              ITUC202: Computer Organization and Architecture — Lesson Plan
+              CEUC202: Computer Organization and Architecture — Lesson Plan
             </h3>
           </div>
           <span className="badge badge-blue">45 Lectures • 5 Units</span>
@@ -74,7 +74,7 @@ export default function LessonPlanningPage({ data }) {
           {previewUrl ? (
             <iframe
               src={previewUrl}
-              title="ITUC202 COA Lesson Plan"
+              title="CEUC202 COA Lesson Plan"
               style={{ width: '100%', height: '100%', border: 'none' }}
               allow="clipboard-write"
             />

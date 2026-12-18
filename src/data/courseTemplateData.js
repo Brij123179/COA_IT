@@ -1,6 +1,6 @@
 /**
  * ==============================================================================
- * COURSE DATA - ITUC202: Computer Organization and Architecture (COA)
+ * COURSE DATA - CEUC202: Computer Organization and Architecture (COA)
  * Department of Information Technology - CSPIT, CHARUSAT
  * Course Faculty: Dr. Aneri Pandya (Assistant Professor)
  * Email: aneripandya.it@charusat.ac.in
@@ -10,8 +10,8 @@
 export const courseTemplateData = {
   // 1. Course & Department Identification
   meta: {
-    code: "ITUC202",
-    shortCode: "ITUC202 - COA",
+    code: "CEUC202",
+    shortCode: "CEUC202 - COA",
     name: "Computer Organization and Architecture",
     shortName: "Computer Architecture",
     department: "Information Technology",
@@ -32,9 +32,9 @@ export const courseTemplateData = {
       "To provide insight details in Processor Components: Control Unit, Registers, Cache Memory, ALU, and Instruction Execution Unit."
     ],
     syllabusPdfUrl: "https://drive.google.com/file/d/1ksIWQKZgiimaIcCaWuAVwiS5Yt2BdpOA/view?usp=sharing",
-    syllabusLocalUrl: "/ITUC202_COA_Syllabus.pdf",
+    syllabusLocalUrl: "/CEUC202_COA_Syllabus.pdf",
     lessonPlanPreviewUrl: "https://drive.google.com/file/d/1yhrQy4TO881AEStgaP4WIaiNPU7siXi5/preview",
-    lessonPlanLocalUrl: "/ITUC202_COA_Lesson_Plan.xlsx",
+    lessonPlanLocalUrl: "/CEUC202_COA_Lesson_Plan.xlsx",
     presentationsDriveUrl: "https://drive.google.com/drive/folders/19Vqz2Rms_hfF-6XW7nwIyLvpNzsUBfDR?usp=sharing",
     questionBankUrl: "https://drive.google.com/drive/folders/1X_5olyAhuXrBHBM8-xnV1_A5GWmGkfEI?usp=sharing",
     logisimSimulationsUrl: "https://drive.google.com/drive/folders/1w7NCizlBg3g0ks64h8-Izffw30X3RQJg?usp=sharing",
@@ -386,7 +386,7 @@ export const courseTemplateData = {
   lessonPlanning: {
     title: "Lesson Planning",
     previewUrl: "https://drive.google.com/file/d/1yhrQy4TO881AEStgaP4WIaiNPU7siXi5/preview",
-    localXlsxUrl: "/ITUC202_COA_Lesson_Plan.xlsx",
+    localXlsxUrl: "/CEUC202_COA_Lesson_Plan.xlsx",
     prerequisitesList: [
       {
         id: "pr-1",

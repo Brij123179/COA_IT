@@ -120,7 +120,7 @@ export default function MaterialsPage({ data }) {
       <SectionHeader
         tag="Academic Repositories"
         title="Material & Official Documents"
-        subtitle={`Official cloud repositories, simulation tools, lecture PPTs, worksheets, and curated playlists for ${meta?.code || 'ITUC202'}: ${meta?.name}.`}
+        subtitle={`Official cloud repositories, simulation tools, lecture PPTs, worksheets, and curated playlists for ${meta?.code || 'CEUC202'}: ${meta?.name}.`}
         rightContent={
           <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
             <a
@@ -374,7 +374,7 @@ export default function MaterialsPage({ data }) {
           <SectionHeader
             tag="Academic Bibliography"
             title="Textbooks & Reference Books"
-            subtitle="Official literature prescribed by CHARUSAT Academic Council for ITUC202."
+            subtitle="Official literature prescribed by CHARUSAT Academic Council for CEUC202."
           />
 
           <div className="card card-glass" style={{ border: '1px solid var(--border-medium)', padding: '2rem' }}>

@@ -15,7 +15,7 @@ export default function HomePage({ data, setActivePage }) {
           <div style={{ maxWidth: '900px' }}>
             {/* Hero Copy */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
-              <span className="badge badge-cyan">{meta?.shortCode || 'ITUC202 - COA'}</span>
+              <span className="badge badge-cyan">{meta?.shortCode || 'CEUC202 - COA'}</span>
               <span className="badge badge-emerald">● Active Course {meta?.academicYear || '2026-27'}</span>
               <span className="badge badge-purple">{meta?.semester || 'Semester IV'}</span>
             </div>
@@ -117,7 +117,7 @@ export default function HomePage({ data, setActivePage }) {
           <SectionHeader
             tag="Pedagogical Blueprint"
             title="Course Outcomes (COs)"
-            subtitle="Essential competencies, hardware design principles, and performance analysis skills acquired through ITUC202."
+            subtitle="Essential competencies, hardware design principles, and performance analysis skills acquired through CEUC202."
             rightContent={
               <button
                 className="btn btn-secondary btn-sm"
@@ -166,7 +166,7 @@ export default function HomePage({ data, setActivePage }) {
             <div className="card card-glass" style={{ border: '1px solid var(--border-medium)', padding: '1.75rem', marginTop: '1.5rem', overflowX: 'auto' }}>
               <div style={{ marginBottom: '1rem' }}>
                 <span className="badge badge-purple" style={{ marginBottom: '0.4rem' }}>Program Outcomes & Specific Outcomes Mapping</span>
-                <h4 style={{ fontSize: '1.15rem', margin: 0 }}>Course Articulation Matrix (ITUC202: COA)</h4>
+                <h4 style={{ fontSize: '1.15rem', margin: 0 }}>Course Articulation Matrix (CEUC202: COA)</h4>
                 <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', margin: '0.25rem 0 0' }}>
                   Correlation Levels: <strong>1: Slight (Low)</strong>, <strong>2: Moderate (Medium)</strong>, <strong>3: Substantial (High)</strong>. "-" indicates no correlation.
                 </p>

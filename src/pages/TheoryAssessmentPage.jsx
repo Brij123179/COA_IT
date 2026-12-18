@@ -41,7 +41,7 @@ export default function TheoryAssessmentPage({ data }) {
         </div>
 
         <p style={{ fontSize: '0.92rem', color: 'var(--text-secondary)', marginBottom: '2rem', maxWidth: '780px', lineHeight: '1.6' }}>
-          Continuous internal evaluation and university examination criteria for <strong>{meta?.code || 'ITUC202'}: {meta?.name || 'Computer Organization and Architecture'}</strong>, Department of Information Technology, CSPIT, CHARUSAT.
+          Continuous internal evaluation and university examination criteria for <strong>{meta?.code || 'CEUC202'}: {meta?.name || 'Computer Organization and Architecture'}</strong>, Department of Information Technology, CSPIT, CHARUSAT.
         </p>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '1.75rem' }}>

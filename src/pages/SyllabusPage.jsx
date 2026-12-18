@@ -310,7 +310,7 @@ export default function SyllabusPage({ data }) {
         <SectionHeader
           tag="Course Bibliography"
           title="Prescribed Textbooks & Reference Literature"
-          subtitle="Official literature prescribed by CHARUSAT Board of Studies for ITUC202."
+          subtitle="Official literature prescribed by CHARUSAT Board of Studies for CEUC202."
         />
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))', gap: '1.5rem', marginBottom: '2.5rem' }}>
